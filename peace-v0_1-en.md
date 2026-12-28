@@ -8,7 +8,7 @@ Draft v0.1
 
 ## Abstract
 
-Several prophetic texts in the Hebrew Bible and the New Testament describe a time when all nations, to the ends of the earth, turn to God in worship. Two thousand years after Jesus, that time has not yet come, and this paper asks how it might. It suggests that the hope is not well served by expecting every person to adopt a single doctrinal system first, because that expectation, when it is pressed, can give rise to resistance and conflict that stand in the way of the very peace it hopes for. The paper proposes another reading: that Jesus's completed mission is distinct from the universal peace Isaiah still awaits, that the way he lived and taught is an example for everyone, and that the Daoist principle of wu wei — non-forcing, non-coercive alignment that works by attraction rather than promotion — describes the way such a peace is best able to come. It also suggests that simplicity helps a teaching keep its heart, a gift that the words of Jesus and the Dao De Jing share.
+Several prophetic texts in the Hebrew Bible and the New Testament describe a time when all nations, to the ends of the earth, turn to God in worship. Two thousand years after Jesus, that time has not yet come, and this paper asks how it might. It suggests that the hope is not well served by expecting every person to adopt a single doctrinal system first, because that expectation, when it is pressed, can give rise to resistance and conflict that stand in the way of the very peace it hopes for. The paper proposes another reading: that Jesus's completed mission is distinct from the universal peace the prophets still await, that the way he lived and taught is an example for everyone, and that the Daoist principle of wu wei — non-forcing, non-coercive alignment that works by attraction rather than promotion — describes the way such a peace is best able to come. It also suggests that simplicity helps a teaching keep its heart, a gift that the words of Jesus and the Dao De Jing share.
 
 This is a constructive theological argument, not a claim of settled doctrine or empirical fact. Its central premise, that different traditions are converging descriptions of one underlying order, is an interpretive choice. The paper states its other choices openly in Section VI, so that a reader who sees things differently can find exactly where the paths part.
 
@@ -52,13 +52,11 @@ Revelation is a harder text to read in the light of those commandments, and it s
 
 The language is violent, and this paper does not pretend otherwise. What it notices is that the sword comes from the mouth and not from the hand, which allows the judgment to be read as truth made plain rather than as military conquest.
 
-The servant of Isaiah 53 can be understood in the same light, as one whose suffering becomes the healing of others.
+Isaiah describes where this leads.
 
-> "With his stripes we are healed." — Isaiah 53:5
+> "They shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more." — Isaiah 2:4
 
-The New Testament sees Jesus in this chapter (Acts 8:32–35; 1 Peter 2:24), and so does this paper. Isaiah also calls Israel the servant (49:3), and Peter writes that Christ suffered "leaving us an example, that ye should follow his steps" (1 Peter 2:21). The chapter can therefore be read as fulfilled in Jesus and also as an example for everyone, with the peace of Isaiah 2:4, in which nations no longer learn war, still to come.
-
-On this reading nothing is taken away from what Jesus accomplished. His mission is complete, and the peace the prophets describe is something all people can take part in, by living the two commandments he gave.
+Nothing here is taken away from what Jesus accomplished. His mission is complete, and the peace Isaiah describes is something all people can take part in, by living the two commandments he gave.
 
 ## III. A Shared Substrate Across Traditions
 
@@ -146,8 +144,6 @@ The third is that the argument is about what a lasting peace requires, and not a
 
 The fourth follows from the third. This paper reads the violence of Revelation symbolically, because a peace won by a final battle would be the kind of peace it has argued cannot last. The text offers some support for this, since it presents itself as a vision passed from God to Jesus, to an angel, and to "his servant John" (Revelation 1:1), and not as a record of Jesus's own teaching. The same applies to Zechariah 14, where the promise of one Lord over all the earth stands beside plague and punishment (14:12–19). This paper takes the promise as the prophecy's end and does not accept the punishment as its means.
 
-The fifth is the reading of Isaiah 53 as an example for everyone. The New Testament applies the chapter to Jesus, and much of Jewish interpretation has understood the servant as Israel. This paper learns from both and does not claim to settle the question between them.
-
 None of these choices is beyond question. They are stated here so that a reader who disagrees can do so in good company, knowing exactly what is being claimed.
 
 ## VII. Conclusion: Peace by Invitation
@@ -174,16 +170,12 @@ This remains one reading among others, offered in the hope that it is useful. If
 - Psalms 86:9
 - Isaiah 2:4
 - Isaiah 11:9
-- Isaiah 49:3
-- Isaiah 53:5
 - Zechariah 14:9, 12–19
 - Matthew 4:8–10
 - Matthew 5:44
 - Matthew 22:15–22, 37, 39
 - Luke 19:1–10
-- Acts 8:32–35
 - James 5:4
-- 1 Peter 2:21, 24
 - Revelation 1:1
 - Revelation 5:13
 - Revelation 15:4
