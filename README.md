@@ -23,7 +23,7 @@ It follows that thread through the relations between faiths, the quarrel between
 
 ## Translations
 
-If a translation disagrees with the English, go by the English. The translations were made by AI and have not been reviewed by native speakers, so corrections are especially welcome. More languages are being added.
+If a translation disagrees with the English, go by the English. The translations were made by AI and have not been reviewed by native speakers, so corrections are especially welcome.
 
 | Language | Text |
 | --- | --- |
