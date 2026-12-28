@@ -48,12 +48,14 @@ If a translation disagrees with the English, go by the English. The translations
 | Japanese | [Text](translations/peace-v0_1-ja.txt) |
 | Khmer | [Text](translations/peace-v0_1-km.txt) |
 | Korean | [Text](translations/peace-v0_1-ko.txt) |
+| Lithuanian | [Text](translations/peace-v0_1-lt.txt) |
 | Norwegian | [Text](translations/peace-v0_1-no.txt) |
 | Polish | [Text](translations/peace-v0_1-pl.txt) |
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
 | Romanian | [Text](translations/peace-v0_1-ro.txt) |
 | Russian | [Text](translations/peace-v0_1-ru.txt) |
 | Slovak | [Text](translations/peace-v0_1-sk.txt) |
+| Slovenian | [Text](translations/peace-v0_1-sl.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
 | Swedish | [Text](translations/peace-v0_1-sv.txt) |
 | Tagalog | [Text](translations/peace-v0_1-tl.txt) |
