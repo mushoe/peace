@@ -37,6 +37,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Dutch | [Text](translations/peace-v0_1-nl.txt) |
 | Finnish | [Text](translations/peace-v0_1-fi.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
+| Georgian | [Text](translations/peace-v0_1-ka.txt) |
 | German | [Text](translations/peace-v0_1-de.txt) |
 | Greek | [Text](translations/peace-v0_1-el.txt) |
 | Hebrew | [Text](translations/peace-v0_1-he.txt) |
