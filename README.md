@@ -28,6 +28,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Language | Text |
 | --- | --- |
 | Arabic | [Text](translations/peace-v0_1-ar.txt) |
+| Bulgarian | [Text](translations/peace-v0_1-bg.txt) |
 | Burmese | [Text](translations/peace-v0_1-my.txt) |
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 | Croatian | [Text](translations/peace-v0_1-hr.txt) |
@@ -36,6 +37,7 @@ If a translation disagrees with the English, go by the English. The translations
 | French | [Text](translations/peace-v0_1-fr.txt) |
 | German | [Text](translations/peace-v0_1-de.txt) |
 | Greek | [Text](translations/peace-v0_1-el.txt) |
+| Hebrew | [Text](translations/peace-v0_1-he.txt) |
 | Hindi | [Text](translations/peace-v0_1-hi.txt) |
 | Hungarian | [Text](translations/peace-v0_1-hu.txt) |
 | Indonesian | [Text](translations/peace-v0_1-id.txt) |
