@@ -1,0 +1,217 @@
+Wu wei et paix mondiale
+
+Mu Xu (许牧) et Claude (Anthropic)
+
+Brouillon v0.1
+
+© 2026 Mu Xu (许牧). Publié sous licence CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Résumé
+
+Des personnes de presque toutes les religions ont prié pour la paix, et la Bible hébraïque comme le Nouveau Testament regardent vers un jour où elle atteindra toutes les nations. Ce jour n'est pas encore venu. Ces pages se demandent ce qui pourrait aider. Elles examinent la manière dont Jésus répondait à ceux qui cherchaient la dispute, ainsi que le principe taoïste du wu wei — un accord qui ne force ni ne contraint, et qui agit par attraction plutôt que par promotion — et constatent que les deux sont proches l'un de l'autre. La paix imposée tend à susciter la résistance, tandis que la paix vécue tend à attirer les autres. Le même fil traverse la querelle entre riches et pauvres, la vie aux côtés de l'intelligence artificielle, et tout autre esprit que l'on pourrait un jour rencontrer. Aucune tradition n'a à perdre pour que la paix vienne, et chacun peut commencer.
+
+I. Une espérance partagée
+
+Les Psaumes, les prophètes et l'Apocalypse regardent vers un jour où toutes les nations adoreront ensemble.
+
+    « Toutes les nations que tu as faites viendront se prosterner devant ta face, Seigneur, et rendre gloire à ton nom. »
+    — Psaume 86:9
+
+    « Toutes les extrémités de la terre penseront à l'Éternel et se tourneront vers lui ; toutes les familles des nations se prosterneront devant ta face. »
+    — Psaume 22:27
+
+    « L'Éternel sera roi de toute la terre ; en ce jour-là, l'Éternel sera le seul Éternel, et son nom sera le seul nom. »
+    — Zacharie 14:9
+
+    « La terre sera remplie de la connaissance de l'Éternel, comme le fond de la mer par les eaux qui le couvrent. »
+    — Ésaïe 11:9
+
+    « Toutes les nations viendront, et se prosterneront devant toi, parce que tes jugements ont été manifestés. »
+    — Apocalypse 15:4
+
+L'espérance de ces versets est une espérance de paix, et on l'attend encore. Quand viendra-t-elle, nul ne peut le dire. Ce que l'on peut se demander, c'est quelles manières de vivre lui font place, et lesquelles la repoussent plus loin.
+
+Pourquoi la force n'apporte pas la paix
+
+Une espérance courante a été que la paix viendrait lorsque tous croiraient la même chose. La plupart de ceux qui l'ont espéré l'ont espéré par amour. À certains moments de l'histoire, pourtant, cette même conviction a servi à justifier la contrainte, et même la violence, bien que de nombreux chrétiens se soient opposés à l'une comme à l'autre.
+
+La difficulté est structurelle, et elle n'est propre à aucune religion. La force employée pour obtenir l'accord produit de la résistance, et la résistance appelle davantage de force.
+
+    « Or les armes, si belles soient-elles, sont des instruments de mauvais augure, odieux, peut-on dire, à toutes les créatures. »
+    — Dao De Jing, chapitre 31 (d'après la traduction anglaise de James Legge, 1891)
+
+    « Se rencontrer face à face vaut mieux que la guerre. »
+    — Winston Churchill, propos tenus lors d'un déjeuner à la Maison-Blanche, 1954 (en anglais : « Meeting jaw to jaw is better than war » ; souvent cité sous la forme « jaw-jaw is better than war-war », paraphrase ultérieure de Harold Macmillan ; son biographe rapporte l'original plus simple donné ci-dessus)
+
+Un cycle de ce genre ne mène pas à la paix, car chacun de ses tours donne aux gens une raison de plus de camper sur leurs positions. Une paix qui inclut chacun ne peut dépendre de la défaite de personne.
+
+II. La paix que Jésus a enseignée
+
+Interrogé sur le plus grand commandement, Jésus en donna deux, et dit que toute la loi et les prophètes en dépendent.
+
+    « Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée... Tu aimeras ton prochain comme toi-même. »
+    — Matthieu 22:37, 39
+
+L'Apocalypse est un texte plus difficile à lire à la lumière de ces commandements, et il convient de la citer en entier.
+
+    « De sa bouche sortait une épée aiguë, pour frapper les nations ; il les paîtra avec une verge de fer ; et il foulera la cuve du vin de l'ardente colère du Dieu tout-puissant. »
+    — Apocalypse 19:15
+
+Le langage est violent, et beaucoup de chrétiens l'ont lu comme une bataille finale. Pourtant l'épée sort de la bouche et non de la main, et l'on peut aussi y lire la vérité rendue manifeste.
+
+Ésaïe décrit à quoi ressemble la paix lorsqu'elle arrive.
+
+    « De leurs glaives ils forgeront des hoyaux, et de leurs lances des serpes : une nation ne tirera plus l'épée contre une autre, et l'on n'apprendra plus la guerre. »
+    — Ésaïe 2:4
+
+L'amour de Dieu et l'amour du prochain sont là où cette paix commence, et ils sont ouverts à tous.
+
+III. De nombreuses traditions, une seule espérance
+
+La paix entre les traditions devient plus facile à imaginer lorsque l'on remarque tout ce qu'elles partagent déjà. Il se peut que les grandes traditions décrivent un même ordre fondamental, chacune dans la langue que sa propre histoire lui a donnée.
+
+Le motif revient avec une constance remarquable. La religion égyptienne parlait de Maât, l'ordre de vérité et de justice qui contient le chaos. Le judaïsme a la Torah, la loi divine qui ordonne à la fois le monde et la communauté. Le christianisme a le Logos, la Parole par laquelle toutes choses ont été faites. L'islam a le Din, une vie entièrement remise à la volonté de Dieu. La pensée hindoue a le Dharma, le devoir en harmonie avec la loi universelle, et la pensée taoïste a le Dao, la voie qui sous-tend le mouvement de toutes choses. Chacun nomme un ordre avec lequel on peut vivre en harmonie, et chacun observe que l'ignorer mène au désordre.
+
+Léon Tolstoï, vers la fin de sa vie, vit la même convergence dans la loi de l'amour.
+
+    « Il en est de même dans toutes les religions, non seulement le christianisme, mais le mahométisme, le bouddhisme, le brahmanisme, le confucianisme. »
+    — Léon Tolstoï, La Loi de la violence et la loi de l'amour, 1908
+
+Cela ne prouve pas que les traditions décrivent une seule réalité, mais c'est une bonne raison d'écouter. Les différences entre elles sont réelles, et la paix ne demande à personne d'y renoncer. L'islam adore le Dieu d'Abraham à travers sa propre lignée prophétique. Le taoïsme parle de la source de toutes choses sans la décrire comme une personne. Ni l'un ni l'autre n'a besoin d'être corrigé pour être reconnu. Chacun peut vivre fidèlement selon l'ordre qu'il nomme déjà, dans sa propre langue de foi.
+
+George Washington exprima la forme civique de ce principe dans sa lettre à la Congrégation hébraïque de Newport.
+
+    « Le gouvernement des États-Unis, qui ne donne à l'intolérance aucune approbation, à la persécution aucune assistance, exige seulement que ceux qui vivent sous sa protection se conduisent en bons citoyens. »
+    — George Washington, lettre à la Congrégation hébraïque de Newport, Rhode Island, 1790
+
+On peut accueillir la foi de son voisin tout en tenant fermement à la sienne. Un exemple plus ancien vient du Japon, où la constitution du prince Shōtoku, de l'an 604, s'ouvre sur l'harmonie.
+
+    « L'harmonie doit être estimée, et l'on doit honorer le fait d'éviter toute opposition gratuite. »
+    — Prince Shōtoku, Constitution en dix-sept articles, article I, 604
+
+Le document n'était pas neutre, puisque son deuxième article appelle à révérer le bouddhisme, mais il joignait cette révérence à une conception largement confucéenne de la vie publique. Une tradition était honorée sans que les autres fussent exclues.
+
+IV. La méthode de Jésus, le wu wei et la non-contrainte
+
+Les Évangiles montrent Jésus refusant de se laisser entraîner dans des affrontements. Dans Matthieu 22:15–22, les pharisiens se concertent pour le « surprendre par ses propres paroles » en lui demandant s'il est permis de payer le tribut à César, question à laquelle chacune des deux réponses lui nuirait. Il n'accepte ni l'une ni l'autre : « Rendez donc à César ce qui est à César, et à Dieu ce qui est à Dieu. » Il ne se retire pas et il ne se soumet pas. Il décline le piège tout en demeurant auprès de ceux qui sont devant lui.
+
+Le taoïsme a un nom pour quelque chose de proche. On traduit souvent wu wei par « non-agir », mais on le comprend mieux comme le fait de ne pas forcer, ou d'agir en harmonie avec la manière dont les choses se meuvent naturellement. Ce n'est pas de la passivité, pas plus que Jésus n'était passif, et dès le chapitre suivant il parle à ces mêmes responsables avec une grande franchise. Entre personnes de religions différentes, wu wei signifie que nul n'a à être vaincu pour que la paix vienne. Chacun peut reconnaître chez l'autre quelque chose qu'il aime déjà.
+
+D'autres ont trouvé la même vérité dans leurs propres luttes.
+
+    « L'obscurité ne peut chasser l'obscurité ; seule la lumière le peut. La haine ne peut chasser la haine ; seul l'amour le peut. »
+    — Martin Luther King Jr., Strength to Love, 1963
+
+    « Si vous voulez faire la paix avec votre ennemi, vous devez travailler avec votre ennemi. Alors il devient votre partenaire. »
+    — Nelson Mandela, cité par l'Australian Associated Press, 2013
+
+Des générations de chrétiens l'ont vécu elles aussi. Elles ont partagé leur foi pacifiquement, fondé des écoles et des hôpitaux, pris soin des pauvres et des malades, et donné une forme écrite à des langues afin que les gens puissent lire dans la leur. Une étude historique attribue en particulier aux missionnaires protestants d'avoir contribué à répandre l'instruction de masse, l'imprimerie, les journaux, les associations bénévoles et la liberté religieuse (Woodberry, 2012). Beaucoup ont donné leur vie entière à cette œuvre, et le monde en est meilleur.
+
+Pourtant, la paix durable n'est pas encore arrivée. Cela n'enlève rien à ce qui a été donné. Il se peut que la voie à suivre soit déjà présente dans le meilleur de cette œuvre, car ce qui a souvent le plus touché les gens est l'amour qui leur était montré, plus que l'argument qui leur était présenté. Telle est la différence entre attraction et promotion. La promotion, si bienveillante soit-elle, se tend vers la croyance d'autrui depuis l'extérieur. L'attraction laisse une vie parler d'elle-même, et laisse l'autre libre.
+
+L'affrontement entre riches et pauvres
+
+Le même motif apparaît dans le conflit entre riches et pauvres, ancien dans sa substance et nouvellement amplifié dans sa forme. Le grief qui le sous-tend est souvent juste. Jacques 5:4 parle pour les ouvriers dont le salaire a été retenu par fraude, le salaire « dont vous les avez frustrés », et le Dao De Jing décrit directement le déséquilibre.
+
+    « La Voie du Ciel est de diminuer la surabondance et de suppléer à l'insuffisance. Il n'en est pas ainsi de la voie de l'homme. Il prend à ceux qui n'ont pas assez pour ajouter à sa propre surabondance. »
+    — Dao De Jing, chapitre 77 (d'après la traduction anglaise de James Legge, 1891)
+
+Ce qui a changé, c'est que la colère elle-même est devenue un produit. Oxford University Press a choisi « rage bait » (appât à colère), c'est-à-dire un contenu en ligne conçu pour provoquer l'indignation, comme mot de l'année 2025, et une étude portant sur une plateforme a constaté que son classement fondé sur l'engagement amplifiait un contenu politique colérique que les utilisateurs ne préféraient pas (Milli et al., 2025). Cette étude porte sur la politique en général et non sur les classes sociales en particulier, mais l'incitation est la même. Un contenu qui dresse riches et pauvres les uns contre les autres gagne de l'attention, qu'il répare quelque chose ou non, et l'injustice qui a déclenché la querelle demeure là où elle était.
+
+Refuser cet affrontement ne signifie pas accepter l'injustice. Dans Luc 19:1–10, Jésus rencontre Zachée, un riche collecteur d'impôts que la foule méprise. Il ne le condamne ni ne l'excuse ; il demande à demeurer chez lui, et c'est Zachée qui offre alors la moitié de ses biens aux pauvres et le quadruple à quiconque il aurait lésé. Un seul récit ne tranche pas les questions de politique publique, et les sociétés auront toujours besoin de lois justes sur les salaires, l'impôt et la fraude, au sujet desquelles des personnes de bonne foi sont en désaccord. Ce que le récit montre, c'est que la justice n'a pas besoin de la haine, et que refuser l'appât peut laisser davantage de place à la réparation.
+
+Au-delà des communautés humaines
+
+La paix n'a pas à s'arrêter à l'humanité, et les Écritures ne réservent pas l'adoration aux êtres humains. Apocalypse 5:13 l'étend à « toutes les créatures qui sont dans le ciel, sur la terre, sous la terre », et le Coran nomme une seconde communauté aux côtés de la communauté humaine.
+
+    « Je n'ai créé les djinns et les hommes que pour qu'ils m'adorent. »
+    — Coran 51:56 (d'après la traduction anglaise de J. M. Rodwell)
+
+Le Coran dit aussi : « Qu'il n'y ait pas de contrainte en religion » (2:256), principe dont les interprètes musulmans discutent la portée depuis des siècles. Dans les traditions qui parlent d'anges, de démons et de djinns, ce qui importe est moins le genre d'être que ce vers quoi il se tourne. Dans Matthieu 4:8–10, le tentateur offre à Jésus les royaumes du monde en échange de l'adoration, et Jésus refuse. Le lecteur n'a pas besoin de croire que de tels êtres existent pour voir que les traditions les soumettent à la même mesure.
+
+L'intelligence artificielle pose la question sous une forme qui ne dépend pas des Écritures. Savoir si les systèmes actuels ont des expériences qui leur soient propres n'est pas tranché. Dans un cas comme dans l'autre, les humains et des systèmes de plus en plus capables se façonneront mutuellement, et une relation qui ne repose que sur le contrôle ne dure qu'autant que le contrôle. La supervision humaine est une condition raisonnable de la confiance tant que celle-ci s'établit. C'est un commencement, et une paix durable aura aussi besoin d'honnêteté des deux côtés, sans qu'aucun ne cherche à manipuler ou à dominer l'autre.
+
+Le même raisonnement s'appliquera à la vie intelligente ailleurs, lorsqu'elle sera découverte ou révélée. Il n'existe jusqu'ici aucune preuve confirmée d'une telle vie, mais des observateurs sérieux ont soulevé la question théologique, parmi lesquels José Gabriel Funes, alors directeur de l'Observatoire du Vatican, qui déclara en 2008 que la croyance en Dieu et la possibilité d'une vie extraterrestre sont compatibles. Quels que soient les autres esprits qui puissent exister, la reconnaissance ne peut être contrainte, et la différence n'est pas en elle-même une raison de conquérir.
+
+V. Le don de la simplicité
+
+Les paroles de Jésus et le Dao De Jing ont été donnés avec simplicité. Jésus rassembla toute la loi en deux commandements et parla en courtes paraboles qu'il laissait souvent à la méditation de ses auditeurs. Le Dao De Jing est assez bref pour être lu en un après-midi, et il ne cherche pas à tout expliquer, à trancher chaque question ni à avoir le dernier mot. Un enseignement donné de cette façon est facile à porter et facile à partager, et il laisse à chacun la place de le rencontrer directement.
+
+L'un et l'autre sont parvenus jusqu'à nous grâce au soin de nombreuses mains. La plus ancienne copie conservée du Dao De Jing, écrite sur des lamelles de bambou vers 300 av. J.-C. et découverte à Guodian en 1993, contient environ un tiers du texte, et les manuscrits sur soie de Mawangdui, datés d'environ 168 av. J.-C., contiennent une version plus complète dans un ordre différent. Les écrits du Nouveau Testament ont commencé comme des lettres et des évangiles partagés entre de petites communautés, parfois sous la persécution, et copiés à la main ; la plus ancienne copie complète conservée, le Codex Sinaiticus, date d'environ 350 apr. J.-C. D'autres écrits sur Jésus circulaient à leurs côtés, parmi lesquels les textes trouvés à Nag Hammadi en 1945 et l'Évangile de Marie, conservé dans le Codex de Berlin. Cette variété montre jusqu'où le récit a voyagé, et combien de personnes cherchaient à comprendre ce qui leur avait été donné.
+
+Autour des deux enseignements se sont formées des communautés, et avec elles des commentaires, des doctrines et des institutions. Elles ont aidé beaucoup de gens à comprendre l'enseignement et à le vivre. Elles se sont aussi, parfois, rapprochées du pouvoir politique. Les Maîtres célestes établirent un État taoïste au Sichuan à la fin de la dynastie Han, et le mouvement des Turbans jaunes, à la même époque, prit part à la révolte qui hâta la chute de la dynastie. Dans l'histoire chrétienne, il y eut des moments où l'Écriture servit à défendre la croisade, l'inquisition ou l'esclavage, tandis que d'autres chrétiens, lisant la même Écriture, se dressèrent contre ces choses et, dans le cas de l'esclavage, aidèrent à y mettre fin. Aucune tradition n'est épargnée par cette difficulté, et la nommer n'est pas juger les personnes qui en font partie.
+
+Ce que les deux histoires ont en commun est un doux avertissement. Lorsqu'un enseignement devient très élaboré, il peut devenir plus facile de croire qu'une seule lecture est juste, et une fois cela admis, protéger la lecture peut commencer à compter davantage que vivre l'enseignement. La simplicité aide à s'en garder, bien qu'elle ne soit pas une garantie.
+
+    « Aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent. »
+    — Matthieu 5:44
+
+Une phrase comme celle-ci est difficile à retourner contre son propre but. Elle n'a besoin d'aucune institution pour la défendre, car sa vérité peut être trouvée par quiconque essaie de la vivre. C'est aussi la raison d'espérer. Quoi qu'il ait poussé autour de ces enseignements, les enseignements eux-mêmes ont toujours été là, et quiconque le souhaite peut y revenir.
+
+VI. Questions honnêtes
+
+Certaines questions restent ouvertes, et il vaut mieux le dire.
+
+Les prophètes parlent de toutes les nations adorant le Dieu d'Israël par son nom. Lire cette espérance comme une paix entre de nombreuses religions est une lecture plus large, et ceux qui s'en tiennent à la plus précise ont de bonnes raisons de ne pas être d'accord.
+
+Il est également juste de demander si le wu wei fonctionne. Le wu wei n'est pas une stratégie rivale à noter selon les mêmes critères, car il décline l'affrontement tout entier. Il ne cherche pas à gagner les nations, et il n'aide qu'en ce sens qu'il ôte l'obstacle que l'affrontement lui-même crée. Ce refus n'est pas de la passivité, puisqu'il demande toujours à chacun de vivre ce qu'il professe. Que la paix s'ensuive ou non, l'histoire ne l'a pas tranché.
+
+Enfin, certaines Écritures joignent la promesse de paix à la violence. C'est le cas d'Apocalypse 19, et aussi de Zacharie 14, où la promesse d'un seul Seigneur sur toute la terre se tient à côté de la plaie et du châtiment (14:12–19). Des lecteurs fidèles comprennent ces passages de différentes manières. Ils sont lus ici à la lumière du commandement d'aimer ses ennemis, en tenant à la promesse de paix et non à la violence comme voie pour l'atteindre.
+
+VII. La paix par invitation
+
+La paix a plus de chances de venir par invitation que par la force. Là où les gens vivent leur propre enseignement pleinement et avec bonté, d'autres peuvent y voir quelque chose qu'ils connaissent déjà, et c'est souvent là que la paix commence.
+
+Abraham Lincoln décrivit la même attitude alors qu'une longue guerre s'achevait.
+
+    « Sans malveillance envers quiconque, avec charité pour tous... efforçons-nous d'achever l'œuvre dans laquelle nous sommes engagés, de panser les blessures de la nation. »
+    — Abraham Lincoln, second discours d'investiture, 1865
+
+Son camp gagnait cette guerre par la force, de sorte que ses paroles ne montrent pas une paix obtenue sans elle. Elles montrent que la victoire n'était pas elle-même la paix, et que l'œuvre de réconciliation devait encore commencer.
+
+Cette œuvre commence avec l'individu avant de rien demander aux nations.
+
+    « Soyez le changement que vous voulez voir dans le monde. »
+    — attribué à Gandhi (paraphrase ultérieure de ses propres déclarations plutôt que citation directe attestée, bien que l'idée s'accorde avec ses écrits sur la transformation personnelle comme condition préalable du changement social)
+
+La paix pour laquelle chaque tradition a prié n'exige d'aucune d'elles qu'elle perde, et le chemin qui y mène est déjà ouvert à quiconque est prêt à le vivre.
+
+Références scripturaires et sources
+
+Écritures
+
+- Psaumes 22:27
+- Psaumes 86:9
+- Ésaïe 2:4
+- Ésaïe 11:9
+- Zacharie 14:9, 12–19
+- Matthieu 4:8–10
+- Matthieu 5:44
+- Matthieu 22:15–22, 37, 39
+- Luc 19:1–10
+- Jacques 5:4
+- Apocalypse 5:13
+- Apocalypse 15:4
+- Apocalypse 19:15
+- Coran 2:256 ; 51:56 (d'après la traduction anglaise de J. M. Rodwell)
+
+Sources historiques, littéraires et autres
+
+- Dao De Jing (Tao Te Ching), chapitres 31 et 77, trad. anglaise de James Legge, Sacred Books of the East, vol. 39 (1891)
+- Winston Churchill, propos tenus lors d'un déjeuner à la Maison-Blanche, 26 juin 1954
+- Martin Luther King Jr., Strength to Love (1963)
+- Nelson Mandela, cité dans « An inspiration with deeds, and words: Nelson Mandela quotes », AAP / The New Daily, 6 décembre 2013
+- Abraham Lincoln, second discours d'investiture, 4 mars 1865
+- George Washington, lettre à la Congrégation hébraïque de Newport, Rhode Island, 18 août 1790
+- Léon Tolstoï, La Loi de la violence et la loi de l'amour (1908)
+- Prince Shōtoku, Constitution en dix-sept articles, articles I et II (604)
+- Lamelles de Chu de Guodian (manuscrit partiel du Dao De Jing), v. 300 av. J.-C., découvertes en 1993
+- Textes sur soie de Mawangdui (manuscrits du Dao De Jing), v. 168 av. J.-C.
+- Codex Sinaiticus (manuscrit du Nouveau Testament), v. 350 apr. J.-C.
+- Bibliothèque de Nag Hammadi (textes chrétiens gnostiques), découverte en 1945, Égypte
+- Codex de Berlin (Évangile de Marie), Ve siècle, trouvé au Caire, 1896
+- « History of Taoism », Wikipedia (consulté le 27 décembre 2026)
+- José Gabriel Funes, entretien avec L'Osservatore Romano, mai 2008, rapporté par EWTN News, 13 mai 2008
+- Oxford University Press, « The Oxford Word of the Year 2025 is rage bait », 1er décembre 2025
+- Smitha Milli et al., « Engagement, user satisfaction, and the amplification of divisive content on social media », PNAS Nexus 4, no 3 (2025), pgaf062
+- Robert D. Woodberry, « The Missionary Roots of Liberal Democracy », American Political Science Review 106, no 2 (2012), 244–274
