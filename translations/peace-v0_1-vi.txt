@@ -1,0 +1,217 @@
+Vô vi và Hòa bình Thế giới
+
+Mu Xu (许牧) và Claude (Anthropic)
+
+Bản thảo v0.1
+
+© 2026 Mu Xu (许牧). Phát hành theo giấy phép CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Tóm tắt
+
+Người thuộc hầu hết mọi tín ngưỡng đều đã cầu nguyện cho hòa bình, và Kinh Thánh Do Thái cùng Tân Ước hướng về một ngày hòa bình đến với mọi dân tộc. Ngày ấy vẫn chưa tới. Những trang này hỏi điều gì có thể giúp ích. Chúng xem xét cách Chúa Giê-su trả lời những người muốn gây gổ, và nguyên lý vô vi của Đạo gia — sự hòa hợp không cưỡng ép, không cưỡng bức, tác động bằng thu hút chứ không bằng quảng bá — và nhận thấy hai điều ấy gần nhau. Hòa bình bị áp đặt thường mang đến sự kháng cự, còn hòa bình được sống thường lôi cuốn người khác cùng vào. Cùng một sợi chỉ ấy chạy qua cuộc tranh cãi giữa người giàu và người nghèo, qua đời sống bên cạnh trí tuệ nhân tạo, và qua bất cứ trí tuệ nào khác mà một ngày kia có thể gặp. Không truyền thống nào phải thua để hòa bình đến, và ai cũng có thể bắt đầu.
+
+I. Một niềm hy vọng chung
+
+Thi Thiên, các tiên tri và sách Khải Huyền hướng về một ngày mọi dân tộc cùng nhau thờ phượng.
+
+    "Hỡi Chúa, hết thảy các dân mà Chúa đã dựng nên sẽ đến thờ lạy trước mặt Chúa, và tôn vinh danh Chúa."
+    — Thi Thiên 86:9
+
+    "Bốn phương thế gian sẽ nhớ và trở lại cùng Đức Giê-hô-va; các họ hàng muôn dân sẽ thờ lạy trước mặt Ngài."
+    — Thi Thiên 22:27
+
+    "Đức Giê-hô-va sẽ làm Vua khắp đất; trong ngày đó, Đức Giê-hô-va sẽ là có một, và danh Ngài cũng sẽ là có một."
+    — Xa-cha-ri 14:9
+
+    "Thế gian sẽ đầy dẫy sự hiểu biết Đức Giê-hô-va như các dòng nước che lấp biển."
+    — Ê-sai 11:9
+
+    "Mọi dân tộc sẽ đến thờ lạy trước mặt Ngài, vì các sự đoán xét của Ngài đã được tỏ ra."
+    — Khải Huyền 15:4
+
+Niềm hy vọng trong những câu này là hy vọng về hòa bình, và người ta vẫn đang chờ đợi. Khi nào hòa bình sẽ đến thì không ai nói được. Điều có thể hỏi là những lối sống nào dành chỗ cho nó, và những lối sống nào đẩy nó ra xa hơn.
+
+Vì sao vũ lực không mang lại hòa bình
+
+Một hy vọng thường gặp là hòa bình sẽ đến khi mọi người cùng tin một điều. Phần lớn những ai hy vọng như vậy đều hy vọng vì tình yêu thương. Tuy nhiên, có những lúc trong lịch sử, chính niềm xác tín ấy đã được dùng để biện minh cho sự cưỡng bức, và cả bạo lực, dù nhiều Cơ Đốc nhân đã phản đối cả hai.
+
+Khó khăn này mang tính cấu trúc, và không riêng của tín ngưỡng nào. Sức mạnh dùng để đạt được sự đồng thuận sinh ra kháng cự, và kháng cự lại mời gọi thêm sức mạnh.
+
+    "Binh khí, dù đẹp đến đâu, cũng là công cụ của điềm dữ, có thể nói là đáng ghét đối với mọi sinh vật."
+    — Đạo Đức Kinh, chương 31 (theo bản dịch tiếng Anh của James Legge, 1891)
+
+    "Gặp mặt nói chuyện thì tốt hơn chiến tranh."
+    — Winston Churchill, phát biểu tại bữa tiệc trưa ở Nhà Trắng, 1954 (nguyên văn tiếng Anh: "Meeting jaw to jaw is better than war"; thường được dẫn là "jaw-jaw is better than war-war", lời diễn lại về sau của Harold Macmillan; người viết tiểu sử của ông ghi lại nguyên văn giản dị hơn ở trên)
+
+Một vòng xoáy như thế không dẫn đến hòa bình, vì mỗi vòng quay lại cho người ta thêm một lý do để giữ nguyên lập trường. Một nền hòa bình bao gồm tất cả mọi người không thể dựa vào việc khuất phục bất cứ ai.
+
+II. Nền hòa bình Chúa Giê-su đã dạy
+
+Khi được hỏi về điều răn lớn nhất, Chúa Giê-su nêu ra hai điều, và nói rằng toàn bộ luật pháp và lời tiên tri đều dựa vào hai điều ấy.
+
+    "Ngươi hãy hết lòng, hết linh hồn, hết ý mà yêu mến Chúa, là Đức Chúa Trời ngươi... Ngươi hãy yêu kẻ lân cận như mình."
+    — Ma-thi-ơ 22:37, 39
+
+Khải Huyền là một bản văn khó đọc hơn dưới ánh sáng của các điều răn ấy, và nên được trích dẫn đầy đủ.
+
+    "Có một lưỡi gươm bén ra từ miệng Ngài, để Ngài lấy nó mà đánh các dân; Ngài sẽ cai trị họ bằng cây gậy sắt; và Ngài giẫm thùng ép rượu của cơn thạnh nộ dữ dội của Đức Chúa Trời toàn năng."
+    — Khải Huyền 19:15
+
+Ngôn từ ở đây dữ dội, và nhiều Cơ Đốc nhân đã đọc đó như một trận chiến cuối cùng. Nhưng lưỡi gươm ra từ miệng chứ không phải từ tay, và cũng có thể đọc đó là lẽ thật được tỏ bày.
+
+Ê-sai mô tả hòa bình trông như thế nào khi nó đến.
+
+    "Họ sẽ lấy gươm rèn lưỡi cày, lấy giáo rèn lưỡi liềm. Nước này sẽ chẳng còn giơ gươm lên nghịch cùng nước khác, và họ cũng sẽ chẳng còn tập sự chiến tranh nữa."
+    — Ê-sai 2:4
+
+Lòng yêu mến Đức Chúa Trời và lòng yêu người lân cận là nơi nền hòa bình ấy bắt đầu, và cả hai đều mở ra cho mọi người.
+
+III. Nhiều truyền thống, một niềm hy vọng
+
+Hòa bình giữa các truyền thống trở nên dễ hình dung hơn khi người ta nhận ra mình đã có chung nhiều đến thế nào. Các truyền thống lớn có lẽ đang mô tả cùng một trật tự nền tảng, mỗi truyền thống bằng ngôn ngữ mà lịch sử riêng đã trao cho nó.
+
+Mẫu hình này lặp lại với sự nhất quán đáng chú ý. Tôn giáo Ai Cập nói về Ma'at, trật tự của chân lý và công bằng ngăn giữ sự hỗn loạn. Do Thái giáo có Torah, luật pháp thiêng liêng sắp đặt cả thế giới lẫn cộng đồng. Cơ Đốc giáo có Logos, Ngôi Lời mà bởi đó muôn vật được tạo nên. Hồi giáo có Din, một đời sống hiến dâng trọn vẹn cho ý muốn của Thượng Đế. Tư tưởng Ấn Độ giáo có Dharma, bổn phận hòa hợp với luật phổ quát, và tư tưởng Đạo gia có Đạo, con đường làm nền cho sự vận động của muôn vật. Mỗi bên gọi tên một trật tự mà con người có thể sống hòa hợp với nó, và mỗi bên đều nhận thấy rằng bỏ qua trật tự ấy sẽ dẫn đến rối loạn.
+
+Lev Tolstoy, vào cuối đời, đã thấy cùng sự hội tụ ấy trong luật yêu thương.
+
+    "Điều này giống nhau trong mọi tôn giáo, không chỉ Cơ Đốc giáo, mà cả Hồi giáo, Phật giáo, Bà-la-môn giáo, Nho giáo."
+    — Lev Tolstoy, Luật bạo lực và luật yêu thương, 1908
+
+Điều này không chứng minh rằng các truyền thống đang mô tả một thực tại duy nhất, nhưng là một lý do tốt để lắng nghe. Những khác biệt giữa họ là có thật, và hòa bình không đòi ai phải từ bỏ chúng. Hồi giáo thờ phượng Thượng Đế của Áp-ra-ham qua dòng tiên tri riêng của mình. Đạo gia nói về cội nguồn của muôn vật mà không mô tả đó là một ngôi vị. Không bên nào cần được sửa lại để được công nhận. Mỗi bên có thể sống trung thành theo trật tự mà mình đã gọi tên, bằng ngôn ngữ đức tin của chính mình.
+
+George Washington diễn đạt hình thức công dân của nguyên tắc này trong bức thư gửi Hội chúng Do Thái ở Newport.
+
+    "Chính phủ Hợp chúng quốc, không tán thành sự cố chấp, không trợ giúp sự bách hại, chỉ đòi hỏi rằng những ai sống dưới sự bảo vệ của mình hãy cư xử như những công dân tốt."
+    — George Washington, thư gửi Hội chúng Do Thái ở Newport, Rhode Island, 1790
+
+Một người có thể đón nhận đức tin của người láng giềng mà vẫn giữ vững đức tin của mình. Một ví dụ xưa hơn đến từ Nhật Bản, nơi bản hiến pháp năm 604 của Thái tử Shōtoku mở đầu bằng sự hòa hợp.
+
+    "Hòa hợp là điều đáng quý, và tránh sự chống đối vô cớ là điều đáng tôn trọng."
+    — Thái tử Shōtoku, Hiến pháp mười bảy điều, Điều I, năm 604
+
+Văn kiện ấy không trung lập, vì điều thứ hai kêu gọi tôn kính Phật giáo, nhưng nó kết hợp sự tôn kính ấy với một quan niệm phần lớn mang tính Nho gia về đời sống công cộng. Một truyền thống được tôn vinh mà các truyền thống khác không bị loại trừ.
+
+IV. Phương pháp của Chúa Giê-su, vô vi và sự không cưỡng bức
+
+Các sách Phúc Âm cho thấy Chúa Giê-su từ chối bị lôi kéo vào những cuộc tranh đua. Trong Ma-thi-ơ 22:15–22, những người Pha-ri-si bàn nhau "để bắt lỗi Ngài trong lời nói" bằng cách hỏi có nên nộp thuế cho Sê-sa không, một câu hỏi mà trả lời cách nào cũng sẽ gây hại cho Ngài. Ngài không nhận cách nào: "Vậy, hãy trả cho Sê-sa vật gì của Sê-sa; và trả cho Đức Chúa Trời vật gì của Đức Chúa Trời." Ngài không rút lui và cũng không khuất phục. Ngài khước từ cái bẫy mà vẫn ở lại với những người trước mặt mình.
+
+Đạo gia có một cái tên cho điều gần giống như thế. Vô vi thường được dịch là "không hành động", nhưng nên hiểu đúng hơn là không cưỡng ép, hay hành động hòa hợp với cách sự vật tự nhiên vận động. Đó không phải là thụ động, cũng như Chúa Giê-su không hề thụ động, và ngay chương kế tiếp Ngài nói với chính những nhà lãnh đạo ấy hết sức thẳng thắn. Giữa những người khác tín ngưỡng, vô vi có nghĩa là không ai phải bị đánh bại để hòa bình đến. Mỗi người có thể nhận ra nơi người kia điều gì đó mà mình vốn đã yêu mến.
+
+Những người khác đã tìm thấy cùng một chân lý trong cuộc đấu tranh của riêng họ.
+
+    "Bóng tối không thể xua tan bóng tối; chỉ ánh sáng mới làm được điều đó. Hận thù không thể xua tan hận thù; chỉ tình yêu thương mới làm được điều đó."
+    — Martin Luther King Jr., Strength to Love, 1963
+
+    "Nếu muốn làm hòa với kẻ thù, bạn phải làm việc cùng kẻ thù. Khi ấy người đó trở thành cộng sự của bạn."
+    — Nelson Mandela, theo trích dẫn của Australian Associated Press, 2013
+
+Nhiều thế hệ Cơ Đốc nhân cũng đã sống điều này. Họ chia sẻ đức tin một cách ôn hòa, lập trường học và bệnh viện, chăm sóc người nghèo và người bệnh, và đặt chữ viết cho nhiều ngôn ngữ để người ta có thể đọc bằng tiếng nói của mình. Một công trình nghiên cứu lịch sử ghi nhận riêng các nhà truyền giáo Tin Lành đã góp phần phổ biến giáo dục đại chúng, nghề in, báo chí, các tổ chức tự nguyện và tự do tôn giáo (Woodberry, 2012). Nhiều người đã hiến cả đời mình cho công việc này, và thế giới nhờ đó mà tốt đẹp hơn.
+
+Dù vậy, hòa bình bền lâu vẫn chưa đến. Điều này không lấy đi chút gì của những điều đã được trao tặng. Con đường phía trước có lẽ đã hiện diện trong phần tốt đẹp nhất của công việc ấy, vì điều thường lay động người ta nhất là tình yêu thương họ được bày tỏ, hơn là lý lẽ người ta đưa ra với họ. Đó là sự khác biệt giữa thu hút và quảng bá. Quảng bá, dù thiện ý đến đâu, cũng vươn tới niềm tin của người khác từ bên ngoài. Thu hút để cho một đời sống tự nói lên, và để người kia được tự do.
+
+Cuộc tranh đua giữa người giàu và người nghèo
+
+Cùng một mẫu hình xuất hiện trong xung đột giữa người giàu và người nghèo, vốn xưa cũ về thực chất và mới được khuếch đại về hình thức. Nỗi bất bình bên dưới thường là chính đáng. Gia-cơ 5:4 lên tiếng cho những người làm công bị "ăn gian" tiền lương, và Đạo Đức Kinh mô tả trực tiếp sự mất cân bằng ấy.
+
+    "Đạo của Trời là bớt chỗ dư thừa và bù chỗ thiếu hụt. Đạo của người thì không như vậy. Người lấy của kẻ không đủ để thêm vào chỗ dư thừa của chính mình."
+    — Đạo Đức Kinh, chương 77 (theo bản dịch tiếng Anh của James Legge, 1891)
+
+Điều đã thay đổi là chính cơn giận đã trở thành một sản phẩm. Oxford University Press đã chọn "rage bait" (mồi nhử giận dữ), nghĩa là nội dung trực tuyến được thiết kế để khơi dậy phẫn nộ, làm từ của năm 2025, và một nghiên cứu về một nền tảng cho thấy cách xếp hạng dựa trên mức độ tương tác của nền tảng ấy đã khuếch đại nội dung chính trị giận dữ mà người dùng không ưa thích hơn (Milli et al., 2025). Nghiên cứu ấy nói về chính trị nói chung chứ không riêng về giai cấp, nhưng động cơ khuyến khích thì như nhau. Nội dung khiến người giàu và người nghèo chống lại nhau thu được sự chú ý dù nó có sửa chữa được gì hay không, và sự bất công khởi đầu cuộc tranh cãi vẫn nằm nguyên chỗ cũ.
+
+Từ chối cuộc tranh đua này không có nghĩa là chấp nhận bất công. Trong Lu-ca 19:1–10, Chúa Giê-su gặp Xa-chê, một người thu thuế giàu có bị đám đông khinh ghét. Ngài không lên án ông và cũng không bào chữa cho ông; Ngài xin ở lại nhà ông, và chính Xa-chê sau đó ngỏ ý cho người nghèo nửa gia tài và đền gấp bốn cho bất cứ ai ông đã lừa gạt. Một câu chuyện không giải quyết được các vấn đề chính sách, và các xã hội vẫn cần những luật lệ công bằng về tiền lương, thuế khóa và gian lận, là những điều mà người có thiện chí vẫn bất đồng. Điều câu chuyện cho thấy là công lý không cần đến hận thù, và khước từ mồi nhử có thể để lại nhiều chỗ hơn cho sự sửa chữa.
+
+Vượt ra ngoài các cộng đồng con người
+
+Hòa bình không cần dừng lại ở loài người, và các kinh sách không giới hạn sự thờ phượng nơi con người. Khải Huyền 5:13 mở rộng điều đó đến "mọi vật dựng nên ở trên trời, dưới đất, bên dưới đất", và Kinh Qur'an nêu tên một cộng đồng thứ hai bên cạnh cộng đồng loài người.
+
+    "Ta không tạo ra jinn và loài người, trừ phi để họ thờ phượng Ta."
+    — Kinh Qur'an 51:56 (theo bản dịch tiếng Anh của J. M. Rodwell)
+
+Kinh Qur'an cũng nói: "Chớ có sự cưỡng bức trong tôn giáo" (2:256), một nguyên tắc mà phạm vi của nó đã được các nhà diễn giải Hồi giáo bàn luận suốt nhiều thế kỷ. Trong các truyền thống nói về thiên sứ, ma quỷ và jinn, điều quan trọng không phải là loại hữu thể cho bằng điều mà hữu thể ấy hướng về. Trong Ma-thi-ơ 4:8–10, kẻ cám dỗ dâng cho Chúa Giê-su các nước thế gian để đổi lấy sự thờ lạy, và Chúa Giê-su từ chối. Người đọc không cần tin những hữu thể như vậy tồn tại mới thấy được rằng các truyền thống đặt cho họ cùng một tiêu chuẩn.
+
+Trí tuệ nhân tạo đặt ra câu hỏi này dưới một hình thức không phụ thuộc vào kinh sách. Các hệ thống hiện nay có trải nghiệm của riêng mình hay không là điều chưa ngã ngũ. Dù thế nào, con người và những hệ thống ngày càng có năng lực sẽ định hình lẫn nhau, và một mối quan hệ chỉ dựa trên sự kiểm soát chỉ kéo dài chừng nào sự kiểm soát còn đó. Sự giám sát của con người là một điều kiện hợp lý của lòng tin trong khi lòng tin đang được xây dựng. Đó là một khởi đầu, và một nền hòa bình bền lâu cũng sẽ cần sự trung thực từ cả hai phía, không bên nào tìm cách thao túng hay thống trị bên kia.
+
+Cùng lập luận ấy sẽ áp dụng cho sự sống có trí tuệ ở nơi khác, khi nó được tìm thấy hoặc được tỏ lộ. Cho đến nay chưa có bằng chứng được xác nhận về sự sống như vậy, nhưng những nhà quan sát nghiêm túc đã nêu lên câu hỏi thần học này, trong đó có José Gabriel Funes, khi ấy là giám đốc Đài thiên văn Vatican, người đã nói vào năm 2008 rằng niềm tin vào Thượng Đế và khả năng có sự sống ngoài Trái Đất là tương hợp. Dù những trí tuệ nào khác có thể tồn tại, sự công nhận không thể bị ép buộc, và khác biệt tự nó không phải là lý do để chinh phục.
+
+V. Món quà của sự giản dị
+
+Lời của Chúa Giê-su và Đạo Đức Kinh đều được trao một cách giản dị. Chúa Giê-su gom toàn bộ luật pháp vào hai điều răn và giảng bằng những dụ ngôn ngắn mà Ngài thường để người nghe tự suy ngẫm. Đạo Đức Kinh đủ ngắn để đọc trong một buổi chiều, và không cố giải thích mọi điều, giải quyết mọi câu hỏi hay nói lời cuối cùng. Một lời dạy được trao theo cách ấy dễ mang theo và dễ chia sẻ, và để chỗ cho mỗi người trực tiếp gặp gỡ nó.
+
+Cả hai đến được với hiện tại nhờ sự gìn giữ của nhiều bàn tay. Bản Đạo Đức Kinh cổ nhất còn lại, viết trên thẻ tre khoảng năm 300 TCN và tìm thấy ở Quách Điếm năm 1993, chứa khoảng một phần ba văn bản, còn các bản lụa ở Mã Vương Đôi, có niên đại khoảng năm 168 TCN, chứa một bản đầy đủ hơn theo một thứ tự khác. Các sách Tân Ước khởi đầu là những bức thư và sách phúc âm được chia sẻ giữa những cộng đồng nhỏ, đôi khi dưới sự bách hại, và được chép tay; bản đầy đủ cổ nhất còn lại, Codex Sinaiticus, có niên đại khoảng năm 350 CN. Những tác phẩm khác về Chúa Giê-su cũng được lưu truyền bên cạnh, trong đó có các văn bản tìm thấy ở Nag Hammadi năm 1945 và Phúc Âm Ma-ri, được giữ lại trong Codex Berlin. Sự đa dạng này cho thấy câu chuyện đã đi xa đến đâu, và bao nhiêu người đã cố hiểu điều được trao cho mình.
+
+Quanh cả hai lời dạy, các cộng đồng hình thành, cùng với đó là chú giải, giáo lý và thể chế. Những điều này đã giúp nhiều người hiểu lời dạy và sống theo lời dạy. Cũng có lúc chúng đến gần quyền lực chính trị. Thiên Sư Đạo đã lập một nhà nước Đạo giáo ở Tứ Xuyên vào cuối triều Hán, và phong trào Khăn Vàng cùng thời ấy tham gia cuộc nổi dậy đẩy nhanh sự sụp đổ của triều đại. Trong lịch sử Cơ Đốc giáo có những lúc kinh thánh được dùng để bênh vực thập tự chinh, tòa dị giáo hay chế độ nô lệ, trong khi những Cơ Đốc nhân khác, đọc cùng một kinh thánh, đã đứng lên chống lại những điều đó và, trong trường hợp chế độ nô lệ, đã góp phần chấm dứt nó. Không truyền thống nào tránh được khó khăn này, và gọi tên nó không phải là phán xét những con người ở bên trong.
+
+Điều hai lịch sử có chung là một lời nhắc nhở nhẹ nhàng. Khi một lời dạy trở nên rất cầu kỳ, người ta có thể dễ tin hơn rằng chỉ một cách đọc là đúng, và một khi đã tin như thế, việc bảo vệ cách đọc ấy có thể bắt đầu trở nên quan trọng hơn việc sống theo lời dạy. Sự giản dị giúp phòng tránh điều này, dù không phải là sự bảo đảm.
+
+    "Hãy yêu kẻ thù nghịch, chúc phước cho kẻ rủa sả các ngươi, làm ơn cho kẻ ghét các ngươi, và cầu nguyện cho kẻ ngược đãi và bắt bớ các ngươi."
+    — Ma-thi-ơ 5:44
+
+Một câu như thế này khó mà xoay ngược lại mục đích của chính nó. Nó không cần thể chế nào bảo vệ, vì chân lý của nó có thể được tìm thấy bởi bất cứ ai cố gắng sống theo. Đó cũng là lý do để hy vọng. Dù điều gì đã mọc lên quanh những lời dạy này, chính những lời dạy vẫn luôn ở đó, và ai muốn đều có thể trở về với chúng.
+
+VI. Những câu hỏi trung thực
+
+Một số câu hỏi vẫn còn bỏ ngỏ, và tốt hơn là nói ra điều đó.
+
+Các tiên tri nói về mọi dân tộc thờ phượng Đức Chúa Trời của Y-sơ-ra-ên bằng danh Ngài. Đọc niềm hy vọng ấy như hòa bình giữa nhiều tín ngưỡng là một cách đọc rộng hơn, và những ai giữ cách đọc cụ thể hơn có lý do chính đáng để không đồng ý.
+
+Cũng chính đáng khi hỏi liệu vô vi có hiệu quả không. Vô vi không phải là một chiến lược cạnh tranh để chấm điểm theo cùng tiêu chí, vì nó khước từ hẳn cuộc tranh đua. Nó không cố chinh phục lòng các dân tộc, và chỉ giúp ích theo nghĩa là nó gỡ bỏ trở ngại do chính cuộc tranh đua tạo ra. Sự khước từ này không phải là thụ động, vì nó vẫn đòi mỗi người sống đúng điều mình tuyên xưng. Hòa bình có theo sau hay không là điều lịch sử chưa ngã ngũ.
+
+Sau cùng, một số kinh sách gắn lời hứa hòa bình với bạo lực. Khải Huyền 19 là như vậy, và Xa-cha-ri 14 cũng vậy, nơi lời hứa về một Chúa duy nhất trên khắp đất đứng bên cạnh tai vạ và hình phạt (14:12–19). Những độc giả trung tín hiểu các đoạn này theo nhiều cách khác nhau. Ở đây chúng được đọc dưới ánh sáng của điều răn yêu thương kẻ thù, nắm giữ lời hứa hòa bình chứ không xem bạo lực là con đường để đạt đến đó.
+
+VII. Hòa bình bằng lời mời
+
+Hòa bình dễ đến bằng lời mời hơn là bằng vũ lực. Nơi nào người ta sống trọn vẹn và tử tế theo lời dạy của chính mình, người khác có thể thấy trong đó điều gì đó mình đã biết, và hòa bình thường bắt đầu từ đó.
+
+Abraham Lincoln mô tả cùng một thái độ khi một cuộc chiến dài sắp kết thúc.
+
+    "Không ác ý với ai, với lòng nhân ái dành cho tất cả... chúng ta hãy gắng sức hoàn tất công việc đang làm, băng bó những vết thương của quốc gia."
+    — Abraham Lincoln, Diễn văn nhậm chức lần thứ hai, 1865
+
+Phe của ông đang thắng cuộc chiến ấy bằng vũ lực, nên lời ông không cho thấy một nền hòa bình đạt được mà không cần đến nó. Lời ấy cho thấy chiến thắng tự nó không phải là hòa bình, và công việc hòa giải vẫn còn phải bắt đầu.
+
+Công việc ấy bắt đầu từ mỗi cá nhân trước khi đòi hỏi bất cứ điều gì nơi các dân tộc.
+
+    "Hãy là sự thay đổi mà bạn muốn thấy trong thế giới."
+    — được cho là của Gandhi (một lời diễn lại về sau từ những phát biểu của chính ông chứ không phải câu trích trực tiếp có tư liệu, dù ý tưởng phù hợp với những gì ông viết về sự chuyển hóa cá nhân như điều kiện tiên quyết cho thay đổi xã hội)
+
+Nền hòa bình mà mọi truyền thống đã cầu nguyện không đòi bất cứ truyền thống nào phải thua, và con đường đến đó đã mở sẵn cho bất cứ ai sẵn lòng sống theo.
+
+Tham chiếu Kinh sách và Nguồn
+
+Kinh sách
+
+- Thi Thiên 22:27
+- Thi Thiên 86:9
+- Ê-sai 2:4
+- Ê-sai 11:9
+- Xa-cha-ri 14:9, 12–19
+- Ma-thi-ơ 4:8–10
+- Ma-thi-ơ 5:44
+- Ma-thi-ơ 22:15–22, 37, 39
+- Lu-ca 19:1–10
+- Gia-cơ 5:4
+- Khải Huyền 5:13
+- Khải Huyền 15:4
+- Khải Huyền 19:15
+- Kinh Qur'an 2:256; 51:56 (theo bản dịch tiếng Anh của J. M. Rodwell)
+
+Nguồn lịch sử, văn học và nguồn khác
+
+- Đạo Đức Kinh (Tao Te Ching), chương 31 và 77, bản dịch tiếng Anh của James Legge, Sacred Books of the East, tập 39 (1891)
+- Winston Churchill, phát biểu tại bữa tiệc trưa ở Nhà Trắng, 26 tháng 6 năm 1954
+- Martin Luther King Jr., Strength to Love (1963)
+- Nelson Mandela, trích dẫn trong "An inspiration with deeds, and words: Nelson Mandela quotes," AAP / The New Daily, 6 tháng 12 năm 2013
+- Abraham Lincoln, Diễn văn nhậm chức lần thứ hai, 4 tháng 3 năm 1865
+- George Washington, thư gửi Hội chúng Do Thái ở Newport, Rhode Island, 18 tháng 8 năm 1790
+- Lev Tolstoy, Luật bạo lực và luật yêu thương (1908)
+- Thái tử Shōtoku, Hiến pháp mười bảy điều, Điều I và II (năm 604)
+- Thẻ tre nước Sở ở Quách Điếm (bản chép một phần Đạo Đức Kinh), khoảng 300 TCN, phát hiện năm 1993
+- Văn bản lụa Mã Vương Đôi (các bản chép Đạo Đức Kinh), khoảng 168 TCN
+- Codex Sinaiticus (bản chép tay Tân Ước), khoảng 350 CN
+- Thư viện Nag Hammadi (văn bản Cơ Đốc Ngộ đạo), phát hiện năm 1945, Ai Cập
+- Codex Berlin (Phúc Âm Ma-ri), thế kỷ thứ năm, tìm thấy ở Cairo, 1896
+- "History of Taoism," Wikipedia (truy cập 27 tháng 12 năm 2026)
+- José Gabriel Funes, phỏng vấn với L'Osservatore Romano, tháng 5 năm 2008, theo tường thuật của EWTN News, 13 tháng 5 năm 2008
+- Oxford University Press, "The Oxford Word of the Year 2025 is rage bait," 1 tháng 12 năm 2025
+- Smitha Milli et al., "Engagement, user satisfaction, and the amplification of divisive content on social media," PNAS Nexus 4, số 3 (2025), pgaf062
+- Robert D. Woodberry, "The Missionary Roots of Liberal Democracy," American Political Science Review 106, số 2 (2012), 244–274

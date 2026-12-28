@@ -37,6 +37,8 @@ If a translation disagrees with the English, go by the English. The translations
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
 | Russian | [Text](translations/peace-v0_1-ru.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
+| Turkish | [Text](translations/peace-v0_1-tr.txt) |
+| Vietnamese | [Text](translations/peace-v0_1-vi.txt) |
 
 ## License
 
