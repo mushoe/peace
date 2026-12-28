@@ -51,6 +51,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Korean | [Text](translations/peace-v0_1-ko.txt) |
 | Latvian | [Text](translations/peace-v0_1-lv.txt) |
 | Lithuanian | [Text](translations/peace-v0_1-lt.txt) |
+| Luxembourgish | [Text](translations/peace-v0_1-lb.txt) |
 | Macedonian | [Text](translations/peace-v0_1-mk.txt) |
 | Maltese | [Text](translations/peace-v0_1-mt.txt) |
 | Norwegian | [Text](translations/peace-v0_1-no.txt) |
