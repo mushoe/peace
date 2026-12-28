@@ -8,7 +8,7 @@ Draft v0.1
 
 ## Abstract
 
-Several prophetic texts in the Hebrew Bible and the New Testament describe a time when all nations, to the ends of the earth, turn to God in worship. Two thousand years after Jesus, that time has not yet come, and this paper asks how it might. It suggests that the hope is not well served by expecting every person to adopt a single doctrinal system first, because that expectation, when it is pressed, can give rise to resistance and conflict that stand in the way of the very peace it hopes for. The paper proposes another reading: that Jesus's completed mission is distinct from the universal peace Isaiah still awaits, that the servant of Isaiah 53 is a pattern Jesus embodied first and others are called to share, that the ongoing work of reconciliation is entrusted to the Spirit's guidance, and that the Daoist principle of wu wei — non-forcing, non-coercive alignment that works by attraction rather than promotion — describes the way such a peace is best able to come. It also suggests that simplicity helps a teaching keep its heart, a gift that the words of Jesus and the Dao De Jing share.
+Several prophetic texts in the Hebrew Bible and the New Testament describe a time when all nations, to the ends of the earth, turn to God in worship. Two thousand years after Jesus, that time has not yet come, and this paper asks how it might. It suggests that the hope is not well served by expecting every person to adopt a single doctrinal system first, because that expectation, when it is pressed, can give rise to resistance and conflict that stand in the way of the very peace it hopes for. The paper proposes another reading: that Jesus's completed mission is distinct from the universal peace Isaiah still awaits, that the way he lived and taught is an example for everyone, and that the Daoist principle of wu wei — non-forcing, non-coercive alignment that works by attraction rather than promotion — describes the way such a peace is best able to come. It also suggests that simplicity helps a teaching keep its heart, a gift that the words of Jesus and the Dao De Jing share.
 
 This is a constructive theological argument, not a claim of settled doctrine or empirical fact. Its central premise, that different traditions are converging descriptions of one underlying order, is an interpretive choice. The paper states its other choices openly in Section VI, so that a reader who sees things differently can find exactly where the paths part.
 
@@ -46,15 +46,7 @@ It may help to separate two things that are often treated as one: the mission th
 
 > "Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind... Thou shalt love thy neighbour as thyself." — Matthew 22:37, 39
 
-Before his departure, he tells his disciples that the work will continue through the Spirit.
-
-> "I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever; even the Spirit of truth... he will guide you into all truth." — John 14:16–17; John 16:13
-
-The emphasis in these passages falls on guidance that continues beyond his earthly ministry, more than on his returning to govern the nations in person.
-
-The same chapter also contains a promise of return. In John 14:3 Jesus says, "I will come again," and the verses that follow describe how: "I am in my Father, and ye in me, and I in you" (14:20), and "we will come unto him, and make our abode with him" (14:23). This paper reads that coming as inward, the awakening of what Paul calls "Christ in you, the hope of glory" (Colossians 1:27) and what some modern writers call Christ consciousness. Paul was writing to believers, and extending that indwelling to every person is this paper's own reading. Matthew 25:31–32 and Acts 1:11 describe a visible return, and this paper reads them symbolically, for the reasons given in Section VI.
-
-Revelation is the harder text, and it should be quoted in full.
+Revelation is a harder text to read in the light of those commandments, and it should be quoted in full.
 
 > "Out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God." — Revelation 19:15
 
@@ -64,9 +56,9 @@ The servant of Isaiah 53 can be understood in the same light, as one whose suffe
 
 > "With his stripes we are healed." — Isaiah 53:5
 
-The New Testament sees Jesus in this chapter (Acts 8:32–35; 1 Peter 2:24), and so does this paper. Isaiah also calls Israel the servant (49:3), and Peter writes that Christ suffered "leaving us an example, that ye should follow his steps" (1 Peter 2:21). The servant can therefore be read as a pattern that Jesus fulfilled first and that others are called to share, with the peace of Isaiah 2:4, in which nations no longer learn war, still to come.
+The New Testament sees Jesus in this chapter (Acts 8:32–35; 1 Peter 2:24), and so does this paper. Isaiah also calls Israel the servant (49:3), and Peter writes that Christ suffered "leaving us an example, that ye should follow his steps" (1 Peter 2:21). The chapter can therefore be read as fulfilled in Jesus and also as an example for everyone, with the peace of Isaiah 2:4, in which nations no longer learn war, still to come.
 
-On this reading nothing is taken away from what Jesus accomplished. His mission is complete, the peace remains open, and the Spirit's guidance leads from one toward the other. How that shared calling is finally fulfilled, and through whom, is a question this paper leaves open.
+On this reading nothing is taken away from what Jesus accomplished. His mission is complete, and the peace the prophets describe is something all people can take part in, by living the two commandments he gave.
 
 ## III. A Shared Substrate Across Traditions
 
@@ -154,9 +146,7 @@ The third is that the argument is about what a lasting peace requires, and not a
 
 The fourth follows from the third. This paper reads the violence of Revelation symbolically, because a peace won by a final battle would be the kind of peace it has argued cannot last. The text offers some support for this, since it presents itself as a vision passed from God to Jesus, to an angel, and to "his servant John" (Revelation 1:1), and not as a record of Jesus's own teaching. The same applies to Zechariah 14, where the promise of one Lord over all the earth stands beside plague and punishment (14:12–19). This paper takes the promise as the prophecy's end and does not accept the punishment as its means.
 
-The fifth is the reading of Jesus's return as inward. John 14 supports it, while Matthew 25 and Acts 1 describe a visible return, which Christian traditions have generally expected. A reader who holds to that expectation will part from the paper here.
-
-The sixth is the reading of Isaiah 53's servant as a pattern to be shared. The New Testament applies the chapter to Jesus, and much of Jewish interpretation has understood the servant as Israel. This paper learns from both and does not claim to settle the question between them.
+The fifth is the reading of Isaiah 53 as an example for everyone. The New Testament applies the chapter to Jesus, and much of Jewish interpretation has understood the servant as Israel. This paper learns from both and does not claim to settle the question between them.
 
 None of these choices is beyond question. They are stated here so that a reader who disagrees can do so in good company, knowing exactly what is being claimed.
 
@@ -190,13 +180,8 @@ This remains one reading among others, offered in the hope that it is useful. If
 - Matthew 4:8–10
 - Matthew 5:44
 - Matthew 22:15–22, 37, 39
-- Matthew 25:31–32
 - Luke 19:1–10
-- John 14:3, 16–17, 20, 23
-- John 16:13
-- Acts 1:11
 - Acts 8:32–35
-- Colossians 1:27
 - James 5:4
 - 1 Peter 2:21, 24
 - Revelation 1:1
