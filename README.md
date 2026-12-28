@@ -8,7 +8,7 @@ Mu Xu (许牧) and Claude (Anthropic)
 >
 > I am only working on the English version. The Chinese version may have translation errors, so corrections are a group effort.
 
-**Read it in English:** [on this site](peace-en.md), as a [PDF](peace-v0_1-en.pdf) or as a [Word file](peace-v0_1-en.docx)
+**[Read the paper](peace-v0_1-en.md)**
 
 ## What it is about
 
@@ -27,9 +27,9 @@ This is a constructive theological argument, not settled doctrine. Section VI sa
 
 If a translation disagrees with the English, go by the English.
 
-| Language | Text | PDF | Word |
-| --- | --- | --- | --- |
-| Chinese (Simplified) | [Text](peace-sc.md) | [PDF](peace-v0_1-sc.pdf) | [Word](peace-v0_1-sc.docx) |
+| Language | Text |
+| --- | --- |
+| Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 
 ## License
 
