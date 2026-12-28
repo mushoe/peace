@@ -31,6 +31,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
 | Hindi | [Text](translations/peace-v0_1-hi.txt) |
+| Portuguese | [Text](translations/peace-v0_1-pt.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
 
 ## License
