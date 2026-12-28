@@ -28,7 +28,9 @@ If a translation disagrees with the English, go by the English. The translations
 | Language | Text |
 | --- | --- |
 | Arabic | [Text](translations/peace-v0_1-ar.txt) |
+| Burmese | [Text](translations/peace-v0_1-my.txt) |
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
+| Croatian | [Text](translations/peace-v0_1-hr.txt) |
 | Dutch | [Text](translations/peace-v0_1-nl.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
 | German | [Text](translations/peace-v0_1-de.txt) |
