@@ -104,7 +104,7 @@ A historical case of a ruler drawing on more than one tradition at once comes fr
 
 The document is not neutral among traditions, since its second article calls for reverence toward Buddhism, but it joins that commitment to a largely Confucian account of how officials and subjects ought to conduct themselves, and it places harmony ahead of both. It is therefore a partial precedent for the recognition this paper argues for: a founding document in which one tradition is honored without the others being excluded.
 
-## IV. Wu Wei as the Required Mechanism
+## IV. Jesus's Method, Wu Wei, and Non-Coercion
 
 Section I established that coercive pursuit of universal worship is structurally self-defeating: force generates resistance, and resistance re-generates force. If the prophesied condition is genuinely reachable, the mechanism must be one that does not depend on coercion.
 
