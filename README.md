@@ -1,4 +1,4 @@
-# Wu Wei and World Peace: A Theological Reconciliation of Unfulfilled Prophecy
+# Wu Wei and World Peace
 
 Draft v0.1
 
@@ -12,11 +12,9 @@ Mu Xu (许牧) and Claude (Anthropic)
 
 ## What it is about
 
-Several biblical prophecies describe a time when all nations worship God. This paper argues that coercion cannot bring that about, because force produces resistance and submission rather than recognition.
+People of nearly every faith have prayed for peace. This paper looks at how Jesus answered those who wanted a fight, and at the Daoist principle of wu wei, or non-forcing, and finds the two close to one another. Peace that is forced tends to bring resistance, while peace that is lived tends to draw others in.
 
-It proposes the Daoist principle of wu wei, or non-forcing, as a better way to understand how that peace could come, and it reads the major traditions as describing one underlying order in different words. It finds something close to wu wei in how Jesus answers a trap: he declines the terms of the contest without withdrawing from the people in front of him. It then applies the same idea to the conflict between rich and poor, and briefly to artificial intelligence and other possible minds.
-
-This is a constructive theological argument, not settled doctrine. Section VI says openly where it departs from traditional readings.
+It follows that thread through the relations between faiths, the quarrel between rich and poor, and life alongside artificial intelligence. No tradition has to lose for peace to come, and anyone can begin.
 
 ## How to help
 
