@@ -6,7 +6,7 @@ Mu Xu (许牧) and Claude (Anthropic)
 
 > **This is a work in progress. Suggestions are welcome.** Please open an issue or a pull request.
 >
-> I am only working on the English version. The Chinese version may have translation errors, so corrections are a group effort.
+> I am only working on the English version. The other languages may have translation errors, so corrections are a group effort.
 
 **[Read the paper](peace-v0_1-en.md)**
 
@@ -23,11 +23,12 @@ It follows that thread through the relations between faiths, the quarrel between
 
 ## Translations
 
-If a translation disagrees with the English, go by the English. The Chinese currently matches an earlier draft and is being updated.
+If a translation disagrees with the English, go by the English. The translations were made by AI and have not been reviewed by native speakers, so corrections are especially welcome. More languages are being added.
 
 | Language | Text |
 | --- | --- |
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
+| Spanish | [Text](translations/peace-v0_1-es.txt) |
 
 ## License
 
