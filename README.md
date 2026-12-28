@@ -38,6 +38,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Indonesian | [Text](translations/peace-v0_1-id.txt) |
 | Italian | [Text](translations/peace-v0_1-it.txt) |
 | Japanese | [Text](translations/peace-v0_1-ja.txt) |
+| Khmer | [Text](translations/peace-v0_1-km.txt) |
 | Korean | [Text](translations/peace-v0_1-ko.txt) |
 | Polish | [Text](translations/peace-v0_1-pl.txt) |
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
