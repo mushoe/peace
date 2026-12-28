@@ -30,8 +30,10 @@ If a translation disagrees with the English, go by the English. The translations
 | Arabic | [Text](translations/peace-v0_1-ar.txt) |
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
+| German | [Text](translations/peace-v0_1-de.txt) |
 | Hindi | [Text](translations/peace-v0_1-hi.txt) |
 | Indonesian | [Text](translations/peace-v0_1-id.txt) |
+| Japanese | [Text](translations/peace-v0_1-ja.txt) |
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
 | Russian | [Text](translations/peace-v0_1-ru.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
