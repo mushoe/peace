@@ -33,6 +33,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 | Croatian | [Text](translations/peace-v0_1-hr.txt) |
 | Czech | [Text](translations/peace-v0_1-cs.txt) |
+| Danish | [Text](translations/peace-v0_1-da.txt) |
 | Dutch | [Text](translations/peace-v0_1-nl.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
 | German | [Text](translations/peace-v0_1-de.txt) |
@@ -49,6 +50,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
 | Romanian | [Text](translations/peace-v0_1-ro.txt) |
 | Russian | [Text](translations/peace-v0_1-ru.txt) |
+| Slovak | [Text](translations/peace-v0_1-sk.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
 | Swedish | [Text](translations/peace-v0_1-sv.txt) |
 | Tagalog | [Text](translations/peace-v0_1-tl.txt) |
