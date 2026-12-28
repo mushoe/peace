@@ -36,12 +36,14 @@ If a translation disagrees with the English, go by the English. The translations
 | Italian | [Text](translations/peace-v0_1-it.txt) |
 | Japanese | [Text](translations/peace-v0_1-ja.txt) |
 | Korean | [Text](translations/peace-v0_1-ko.txt) |
+| Polish | [Text](translations/peace-v0_1-pl.txt) |
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
 | Russian | [Text](translations/peace-v0_1-ru.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
 | Tagalog | [Text](translations/peace-v0_1-tl.txt) |
 | Thai | [Text](translations/peace-v0_1-th.txt) |
 | Turkish | [Text](translations/peace-v0_1-tr.txt) |
+| Ukrainian | [Text](translations/peace-v0_1-uk.txt) |
 | Vietnamese | [Text](translations/peace-v0_1-vi.txt) |
 
 ## License
