@@ -16,15 +16,25 @@ This is a constructive theological argument, not a claim of settled doctrine or 
 
 The Hebrew Bible and the New Testament both describe, in more than one prophetic voice, a future in which the worship of God is universal.
 
-> "All nations whom thou hast made shall come and worship before thee, O Lord; and shall glorify thy name." — Psalm 86:9
+> "All nations whom thou hast made shall come and worship before thee, O Lord; and shall glorify thy name."
+>
+> — Psalm 86:9
 
-> "All the ends of the world shall remember and turn unto the Lord: and all the kindreds of the nations shall worship before thee." — Psalm 22:27
+> "All the ends of the world shall remember and turn unto the Lord: and all the kindreds of the nations shall worship before thee."
+>
+> — Psalm 22:27
 
-> "The Lord shall be king over all the earth: in that day shall there be one Lord, and his name one." — Zechariah 14:9
+> "The Lord shall be king over all the earth: in that day shall there be one Lord, and his name one."
+>
+> — Zechariah 14:9
 
-> "The earth shall be full of the knowledge of the Lord, as the waters cover the sea." — Isaiah 11:9
+> "The earth shall be full of the knowledge of the Lord, as the waters cover the sea."
+>
+> — Isaiah 11:9
 
-> "All nations shall come and worship before thee; for thy judgments are made manifest." — Revelation 15:4
+> "All nations shall come and worship before thee; for thy judgments are made manifest."
+>
+> — Revelation 15:4
 
 These verses share one hope across the Psalms, the prophets, and Revelation, and that hope has not yet been fulfilled. The worship of the God of Israel has reached every continent, but it has never been universal. The prophecies may be read as mistaken, or as describing a future that will arrive in its own time, or as describing a future that will arrive in a different way than has usually been expected. This paper explores the third possibility.
 
@@ -34,9 +44,13 @@ The way most often expected has been conversion, in the sense that one doctrinal
 
 The difficulty is a structural one, and it is not particular to any faith. Force used to secure agreement produces resistance, and resistance invites more force.
 
-> "Now arms, however beautiful, are instruments of evil omen, hateful, it may be said, to all creatures." — Dao De Jing, chapter 31 (trans. James Legge, 1891)
+> "Now arms, however beautiful, are instruments of evil omen, hateful, it may be said, to all creatures."
+>
+> — Dao De Jing, chapter 31 (trans. James Legge, 1891)
 
-> "Meeting jaw to jaw is better than war." — Winston Churchill, remarks at a White House luncheon, 1954 (commonly rendered "jaw-jaw is better than war-war," a later paraphrase by Harold Macmillan; his biographer records the plainer original above)
+> "Meeting jaw to jaw is better than war."
+>
+> — Winston Churchill, remarks at a White House luncheon, 1954 (commonly rendered "jaw-jaw is better than war-war," a later paraphrase by Harold Macmillan; his biographer records the plainer original above)
 
 A cycle of this kind does not lead toward shared worship, because each turn of it gives people another reason to hold their ground. If the prophets describe a peace that includes everyone, then it must come by a way that does not depend on overcoming anyone.
 
@@ -44,17 +58,23 @@ A cycle of this kind does not lead toward shared worship, because each turn of i
 
 It may help to separate two things that are often treated as one: the mission the Gospels record Jesus as completing, and the universal peace the prophets describe. The Gospels present his completed work in specific terms, as his death, his resurrection, and two commandments on which he says all the law and the prophets depend.
 
-> "Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind... Thou shalt love thy neighbour as thyself." — Matthew 22:37, 39
+> "Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind... Thou shalt love thy neighbour as thyself."
+>
+> — Matthew 22:37, 39
 
 Revelation is a harder text to read in the light of those commandments, and it should be quoted in full.
 
-> "Out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God." — Revelation 19:15
+> "Out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God."
+>
+> — Revelation 19:15
 
 The language is violent, and this paper does not pretend otherwise. What it notices is that the sword comes from the mouth and not from the hand, which allows the judgment to be read as truth made plain rather than as military conquest.
 
 Isaiah describes where this leads.
 
-> "They shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more." — Isaiah 2:4
+> "They shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more."
+>
+> — Isaiah 2:4
 
 Nothing here is taken away from what Jesus accomplished. His mission is complete, and the peace Isaiah describes is something all people can take part in, by living the two commandments he gave.
 
@@ -66,17 +86,23 @@ The pattern recurs with notable consistency. Egyptian religion spoke of Ma'at, t
 
 Leo Tolstoy, near the end of his life, saw the same convergence in the law of love.
 
-> "This is the same in all religions, not just Christianity, but Mohammedanism, Buddhism, Brahmanism, Confucianism." — Leo Tolstoy, *The Law of Violence and the Law of Love*, 1908
+> "This is the same in all religions, not just Christianity, but Mohammedanism, Buddhism, Brahmanism, Confucianism."
+>
+> — Leo Tolstoy, *The Law of Violence and the Law of Love*, 1908
 
 This paper takes that convergence as evidence, though not as proof, that the traditions are compatible descriptions of one reality. The differences between them are real, and this reading does not ask anyone to give them up. Islam worships the God of Abraham through its own prophetic line. Daoism speaks of the source of all things without describing it as a person. Neither needs to be corrected in order to be recognized. Universal worship, understood in this way, asks each tradition to live faithfully by the order it already names, and it does not require anyone to abandon their own language of faith.
 
 George Washington expressed the civic form of this principle in his letter to the Hebrew Congregation at Newport.
 
-> "The Government of the United States, which gives to bigotry no sanction, to persecution no assistance, requires only that they who live under its protection should demean themselves as good citizens." — George Washington, letter to the Hebrew Congregation at Newport, Rhode Island, 1790
+> "The Government of the United States, which gives to bigotry no sanction, to persecution no assistance, requires only that they who live under its protection should demean themselves as good citizens."
+>
+> — George Washington, letter to the Hebrew Congregation at Newport, Rhode Island, 1790
 
 A person can welcome a neighbor's faith and still hold firmly to their own. An older example comes from Japan, where Prince Shōtoku's constitution of 604 CE opens with harmony.
 
-> "Harmony is to be valued, and an avoidance of wanton opposition to be honoured." — Prince Shōtoku, Seventeen-Article Constitution, Article I, 604 CE
+> "Harmony is to be valued, and an avoidance of wanton opposition to be honoured."
+>
+> — Prince Shōtoku, Seventeen-Article Constitution, Article I, 604 CE
 
 The document was not neutral, since its second article calls for reverence toward Buddhism, but it joined that reverence to a largely Confucian account of public life. One tradition was honored without the others being excluded.
 
@@ -88,9 +114,13 @@ Daoism has a name for something close to this. Wu wei is often translated as "no
 
 Others have found the same truth in their own struggles.
 
-> "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that." — Martin Luther King Jr., *Strength to Love*, 1963
+> "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that."
+>
+> — Martin Luther King Jr., *Strength to Love*, 1963
 
-> "If you want to make peace with your enemy, you have to work with your enemy. Then he becomes your partner." — Nelson Mandela, as quoted by the Australian Associated Press, 2013
+> "If you want to make peace with your enemy, you have to work with your enemy. Then he becomes your partner."
+>
+> — Nelson Mandela, as quoted by the Australian Associated Press, 2013
 
 Generations of Christians have lived this as well. They have shared their faith peacefully, founded schools and hospitals, cared for the poor and the sick, and put languages into writing so that people could read in their own tongue. One historical study credits Protestant missionaries in particular with helping to spread mass education, printing, newspapers, voluntary organizations, and religious liberty (Woodberry, 2012). Many gave their whole lives to this work, and the world is better for it.
 
@@ -100,7 +130,9 @@ Even so, the universal worship and lasting peace that the prophets describe have
 
 The same pattern appears in the conflict between rich and poor, which is ancient in substance and newly amplified in form. The grievance beneath it is often just. James 5:4 speaks for workers whose wages are "kept back by fraud," and the Dao De Jing describes the imbalance directly.
 
-> "It is the Way of Heaven to diminish superabundance, and to supplement deficiency. It is not so with the way of man. He takes away from those who have not enough to add to his own superabundance." — Dao De Jing, chapter 77 (trans. James Legge, 1891)
+> "It is the Way of Heaven to diminish superabundance, and to supplement deficiency. It is not so with the way of man. He takes away from those who have not enough to add to his own superabundance."
+>
+> — Dao De Jing, chapter 77 (trans. James Legge, 1891)
 
 What has changed is that the anger itself has become a product. Oxford University Press chose "rage bait," meaning online content designed to provoke outrage, as its word of the year for 2025, and a study of one platform found that its engagement-based ranking amplified angry political content that users did not prefer (Milli et al., 2025). That study concerns politics in general and not class in particular, but the incentive is the same. Content that sets rich and poor against each other earns attention whether or not it repairs anything, and the injustice that began the quarrel is left where it was.
 
@@ -110,7 +142,9 @@ Refusing this contest does not mean accepting the injustice. In Luke 19:1–10 J
 
 Nothing in this argument depends on the parties being human, and the scriptures themselves do not confine worship to humanity. Revelation 5:13 extends it to "every creature which is in heaven, and on the earth, and under the earth," and the Quran names a second community alongside the human one.
 
-> "I have not created Djinn and men, but that they should worship me." — Quran 51:56 (trans. J. M. Rodwell)
+> "I have not created Djinn and men, but that they should worship me."
+>
+> — Quran 51:56 (trans. J. M. Rodwell)
 
 The Quran also says, "Let there be no compulsion in Religion" (2:256), a principle whose scope Muslim interpreters have discussed for centuries. In the traditions that speak of angels, demons, and jinn, what matters is less the kind of being than what it turns toward. In Matthew 4:8–10 the tempter offers Jesus the kingdoms of the world in exchange for worship, and Jesus declines. A reader need not believe that such beings exist to see that the traditions hold them to the same standard.
 
@@ -128,7 +162,9 @@ Around both teachings, communities formed, and with them commentary, doctrine, a
 
 What the two histories share is a gentle warning. When a teaching grows very elaborate, it can become easier to believe that only one reading is right, and once that is believed, protecting the reading can begin to matter more than living the teaching. Simplicity helps to guard against this, though it is no guarantee.
 
-> "Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you." — Matthew 5:44
+> "Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you."
+>
+> — Matthew 5:44
 
 A sentence like this is difficult to turn against its own purpose. It needs no institution to defend it, because its truth can be found by anyone who tries to live it. That is also the reason for hope. Whatever has grown up around these teachings, the teachings themselves have been there the whole time, and anyone who wishes to can return to them.
 
@@ -152,13 +188,17 @@ This paper has suggested that the peace the prophets describe is more likely to 
 
 Abraham Lincoln described the same posture as a long war was ending.
 
-> "With malice toward none, with charity for all... let us strive on to finish the work we are in, to bind up the nation's wounds." — Abraham Lincoln, Second Inaugural Address, 1865
+> "With malice toward none, with charity for all... let us strive on to finish the work we are in, to bind up the nation's wounds."
+>
+> — Abraham Lincoln, Second Inaugural Address, 1865
 
 His side was winning that war by force, so his words do not show a peace achieved without it. They show that victory was not itself the peace, and that the work of reconciliation still had to begin.
 
 That work begins with the individual before it asks anything of nations.
 
-> "Be the change you want to see in the world." — attributed to Gandhi (a later paraphrase of his own statements rather than a documented direct quotation, though the sentiment is consistent with his writing on personal transformation as the precondition for social change)
+> "Be the change you want to see in the world."
+>
+> — attributed to Gandhi (a later paraphrase of his own statements rather than a documented direct quotation, though the sentiment is consistent with his writing on personal transformation as the precondition for social change)
 
 This remains one reading among others, offered in the hope that it is useful. If it is right, then the peace that every tradition has prayed for does not require any of them to lose, and the way toward it is already open to anyone willing to live it.
 
