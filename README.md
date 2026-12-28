@@ -35,6 +35,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Czech | [Text](translations/peace-v0_1-cs.txt) |
 | Danish | [Text](translations/peace-v0_1-da.txt) |
 | Dutch | [Text](translations/peace-v0_1-nl.txt) |
+| Estonian | [Text](translations/peace-v0_1-et.txt) |
 | Finnish | [Text](translations/peace-v0_1-fi.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
 | Georgian | [Text](translations/peace-v0_1-ka.txt) |
@@ -51,6 +52,7 @@ If a translation disagrees with the English, go by the English. The translations
 | Latvian | [Text](translations/peace-v0_1-lv.txt) |
 | Lithuanian | [Text](translations/peace-v0_1-lt.txt) |
 | Macedonian | [Text](translations/peace-v0_1-mk.txt) |
+| Maltese | [Text](translations/peace-v0_1-mt.txt) |
 | Norwegian | [Text](translations/peace-v0_1-no.txt) |
 | Polish | [Text](translations/peace-v0_1-pl.txt) |
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
