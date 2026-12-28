@@ -31,11 +31,13 @@ If a translation disagrees with the English, go by the English. The translations
 | Burmese | [Text](translations/peace-v0_1-my.txt) |
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 | Croatian | [Text](translations/peace-v0_1-hr.txt) |
+| Czech | [Text](translations/peace-v0_1-cs.txt) |
 | Dutch | [Text](translations/peace-v0_1-nl.txt) |
 | French | [Text](translations/peace-v0_1-fr.txt) |
 | German | [Text](translations/peace-v0_1-de.txt) |
 | Greek | [Text](translations/peace-v0_1-el.txt) |
 | Hindi | [Text](translations/peace-v0_1-hi.txt) |
+| Hungarian | [Text](translations/peace-v0_1-hu.txt) |
 | Indonesian | [Text](translations/peace-v0_1-id.txt) |
 | Italian | [Text](translations/peace-v0_1-it.txt) |
 | Japanese | [Text](translations/peace-v0_1-ja.txt) |
