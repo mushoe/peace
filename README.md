@@ -48,7 +48,9 @@ If a translation disagrees with the English, go by the English. The translations
 | Japanese | [Text](translations/peace-v0_1-ja.txt) |
 | Khmer | [Text](translations/peace-v0_1-km.txt) |
 | Korean | [Text](translations/peace-v0_1-ko.txt) |
+| Latvian | [Text](translations/peace-v0_1-lv.txt) |
 | Lithuanian | [Text](translations/peace-v0_1-lt.txt) |
+| Macedonian | [Text](translations/peace-v0_1-mk.txt) |
 | Norwegian | [Text](translations/peace-v0_1-no.txt) |
 | Polish | [Text](translations/peace-v0_1-pl.txt) |
 | Portuguese | [Text](translations/peace-v0_1-pt.txt) |
