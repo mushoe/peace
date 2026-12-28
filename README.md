@@ -25,7 +25,7 @@ This is a constructive theological argument, not settled doctrine. Section VI sa
 
 ## Translations
 
-If a translation disagrees with the English, go by the English.
+If a translation disagrees with the English, go by the English. The Chinese currently matches an earlier draft and is being updated.
 
 | Language | Text |
 | --- | --- |
