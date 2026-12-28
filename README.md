@@ -27,6 +27,7 @@ If a translation disagrees with the English, go by the English. The translations
 
 | Language | Text |
 | --- | --- |
+| Arabic | [Text](translations/peace-v0_1-ar.txt) |
 | Chinese (Simplified) | [Text](translations/peace-v0_1-zh-Hans.txt) |
 | Hindi | [Text](translations/peace-v0_1-hi.txt) |
 | Spanish | [Text](translations/peace-v0_1-es.txt) |
